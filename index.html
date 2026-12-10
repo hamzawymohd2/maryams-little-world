@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8d9df">
+  <title>MARYAM'S LITTLE WORLD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <section class="welcome-stage" id="welcomeStage" aria-label="Welcome">
+    <div class="welcome-orbit orbit-one"></div>
+    <div class="welcome-orbit orbit-two"></div>
+    <div class="welcome-stars" aria-hidden="true">
+      <span>✦</span><span>✧</span><span>✦</span><span>·</span><span>✧</span><span>·</span>
+    </div>
+    <div class="welcome-content">
+      <p class="welcome-kicker">A little world of friendship & wonder</p>
+      <h1>Welcome to<br><span>MARYAM'S LITTLE WORLD</span></h1>
+      <p class="welcome-copy">A beautiful surprise has been waiting for you.</p>
+      <button class="discover-button magnetic" id="discoverButton">
+        <span>ENTER MY LITTLE WORLD</span>
+      </button>
+    </div>
+  </section>
+
+  <div class="cinematic-transition" id="cinematicTransition" aria-hidden="true">
+    <div class="transition-light"></div>
+  </div>
+
+  <main class="main-world" id="mainWorld" aria-hidden="true" inert>
+    <nav class="top-nav" aria-label="Main navigation">
+      <button class="nav-brand" data-target="home" aria-label="Return to the main menu">MLW</button>
+      <span class="nav-title">MARYAM'S LITTLE WORLD</span>
+      <button class="back-button" id="backToMenu" data-target="home" hidden>
+        <span aria-hidden="true">←</span> Back to the world
+      </button>
+    </nav>
+    <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+
+    <section class="world-section home-section active" id="home" aria-labelledby="homeTitle">
+      <div class="home-content">
+        <div class="home-intro">
+          <p class="section-kicker">For one truly wonderful person</p>
+          <h2 id="homeTitle">A LITTLE WORLD,<br><em>MADE JUST FOR YOU</em></h2>
+          <p>Welcome, Maryam. This is a place for smiles, beautiful memories, heartfelt wishes, and everything that makes you wonderfully you.</p>
+        </div>
+        <div class="menu-grid" aria-label="Explore your birthday world">
+          <button class="menu-card" data-target="memories">
+            <span class="menu-icon" aria-hidden="true">✧</span><span class="menu-title">OUR LITTLE MEMORIES</span><span class="menu-subtitle">A few moments to keep close</span>
+          </button>
+          <button class="menu-card" data-target="message">
+            <span class="menu-icon" aria-hidden="true">♡</span><span class="menu-title">A LETTER FOR YOU</span><span class="menu-subtitle">A little note from the heart</span>
+          </button>
+          <button class="menu-card" data-target="personality">
+            <span class="menu-icon" aria-hidden="true">✦</span><span class="menu-title">LITTLE THINGS ABOUT YOU</span><span class="menu-subtitle">Four reasons you shine</span>
+          </button>
+          <button class="menu-card" data-target="celebration">
+            <span class="menu-icon" aria-hidden="true">♧</span><span class="menu-title">LET'S MAKE YOUR BIRTHDAY</span><span class="menu-subtitle">Candles, wishes & a little magic</span>
+          </button>
+          <button class="menu-card" data-target="wish">
+            <span class="menu-icon" aria-hidden="true">☾</span><span class="menu-title">MAKE A WISH</span><span class="menu-subtitle">Send a wish into the universe</span>
+          </button>
+          <button class="menu-card" data-target="surprises">
+            <span class="menu-icon" aria-hidden="true">◇</span><span class="menu-title">SURPRISE FOR YOU</span><span class="menu-subtitle">Little treasures are hidden here</span>
+          </button>
+          <button class="menu-card" data-target="countdown">
+            <span class="menu-icon" aria-hidden="true">⌛</span><span class="menu-title">THE BIG DAY</span><span class="menu-subtitle">See how close your day is</span>
+          </button>
+          <button class="menu-card menu-card-featured" data-target="final">
+            <span class="menu-icon" aria-hidden="true">☆</span><span class="menu-title">ONE LAST SURPRISE</span><span class="menu-subtitle">A birthday wish, just for you</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="world-section memories-section" id="memories" aria-labelledby="memoriesTitle" hidden>
+      <div class="section-heading">
+        <p class="section-kicker">A little gallery, made with love</p>
+        <h2 id="memoriesTitle">OUR LITTLE MEMORIES</h2>
+        <p class="section-description">A few lovely reminders of the smiles, stories, and beautiful chapters still to come.</p>
+      </div>
+      <div class="memory-grid">
+        <figure class="memory-card">
+          <img src="assets/placeholder-memory-one.svg" alt="Soft pastel landscape with a glowing moon">
+          <figcaption>A day made brighter by you</figcaption>
+        </figure>
+        <figure class="memory-card">
+          <img src="assets/placeholder-memory-two.svg" alt="Pastel landscape with the words A smile worth remembering">
+          <figcaption>A smile worth remembering</figcaption>
+        </figure>
+        <figure class="memory-card">
+          <img src="assets/placeholder-memory-three.svg" alt="Pastel landscape with the words Another beautiful chapter">
+          <figcaption>Another beautiful chapter</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="world-section countdown-section" id="countdown" aria-labelledby="countdownTitle" hidden>
+      <div class="section-heading reveal">
+        <p class="section-kicker">A beautiful day is approaching</p>
+        <h2 id="countdownTitle">THE BIG DAY IS GETTING CLOSER!</h2>
+      </div>
+      <div class="countdown-grid reveal" id="countdownGrid">
+        <div class="countdown-card"><strong id="days">000</strong><span>DAYS</span></div>
+        <div class="countdown-card"><strong id="hours">00</strong><span>HOURS</span></div>
+        <div class="countdown-card"><strong id="minutes">00</strong><span>MINUTES</span></div>
+        <div class="countdown-card"><strong id="seconds">00</strong><span>SECONDS</span></div>
+      </div>
+      <p class="countdown-date reveal">May 28, 2027 · 12:00 AM</p>
+    </section>
+
+    <section class="world-section message-section" id="message" aria-labelledby="messageTitle" hidden>
+      <div class="letter-shell reveal">
+        <div class="letter-decoration">✦</div>
+        <p class="section-kicker">A note from the heart</p>
+        <h2 id="messageTitle">A Special Birthday Letter</h2>
+        <div class="letter">
+          <p>Dear Maryam,</p>
+          <p>Your friendship is one of those rare gifts that makes ordinary days feel warmer and meaningful moments feel unforgettable. The happiness you bring to the people around you is gentle, genuine, and truly special.</p>
+          <p>I wish you a year filled with courage, beautiful surprises, real laughter, and dreams that slowly become milestones. May every step bring you closer to everything you hope for, and may you always remember how capable, kind, and extraordinary you are.</p>
+          <p>Here is to another year of friendship, shared memories, big dreams, and a future full of success and beautiful stories.</p>
+          <p class="letter-signoff">With so much care & celebration,<br><em>Your best friend</em></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="world-section personality-section" id="personality" aria-labelledby="personalityTitle" hidden>
+      <div class="section-heading reveal">
+        <p class="section-kicker">All the little reasons</p>
+        <h2 id="personalityTitle">Little Things About Maryam</h2>
+      </div>
+      <div class="trait-grid reveal">
+        <button class="trait-card" data-message="You have a way of making people feel seen, heard, and genuinely valued.">
+          <span class="trait-icon">♡</span><h3>Your Warm Heart</h3><p>Tap to reveal</p>
+        </button>
+        <button class="trait-card" data-message="You make ordinary moments interesting, funny, and worth remembering.">
+          <span class="trait-icon">✦</span><h3>Your Beautiful Energy</h3><p>Tap to reveal</p>
+        </button>
+        <button class="trait-card" data-message="Your strength is quiet, steady, and far more powerful than you sometimes realize.">
+          <span class="trait-icon">✧</span><h3>Your Quiet Strength</h3><p>Tap to reveal</p>
+        </button>
+        <button class="trait-card" data-message="You dream boldly, and the world is better for every dream you choose to follow.">
+          <span class="trait-icon">☾</span><h3>Your Big Dreams</h3><p>Tap to reveal</p>
+        </button>
+      </div>
+    </section>
+
+    <section class="world-section celebration-section" id="celebration" aria-labelledby="celebrationTitle" hidden>
+      <div class="celebration-lights" aria-hidden="true"></div>
+      <div class="section-heading reveal">
+        <p class="section-kicker">A moment made for you</p>
+        <h2 id="celebrationTitle">LET'S MAKE YOUR BIRTHDAY!</h2>
+      </div>
+      <p class="wish-instruction" id="cakeInstruction" aria-live="polite">Close your eyes, make a wish, and tap each candle three times.</p>
+      <div class="cake-stage reveal">
+        <div class="balloon balloon-one"></div>
+        <div class="balloon balloon-two"></div>
+        <div class="balloon balloon-three"></div>
+        <div class="cake" id="cake" role="group" aria-label="Birthday cake with three interactive candles">
+          <div class="candles">
+            <button class="candle" aria-label="Candle 1, tap three times to blow it out" aria-pressed="false"><span class="flame"></span></button>
+            <button class="candle" aria-label="Candle 2, tap three times to blow it out" aria-pressed="false"><span class="flame"></span></button>
+            <button class="candle" aria-label="Candle 3, tap three times to blow it out" aria-pressed="false"><span class="flame"></span></button>
+          </div>
+          <div class="cake-tier tier-top"><span></span></div>
+          <div class="cake-tier tier-middle"><span></span></div>
+          <div class="cake-tier tier-bottom"><span></span></div>
+          <div class="cake-plate"></div>
+        </div>
+      </div>
+      <button class="glow-button replay-button" id="replayCelebration">Relight the candles</button>
+    </section>
+
+    <section class="world-section wish-section" id="wish" aria-labelledby="wishTitle" hidden>
+      <div class="wish-shell reveal">
+        <div class="wish-sparkle">✦</div>
+        <p class="section-kicker">The universe is listening</p>
+        <h2 id="wishTitle">MAKE A WISH</h2>
+        <form id="wishForm">
+          <label for="wishInput">Write a wish for your next beautiful chapter</label>
+          <textarea id="wishInput" maxlength="500" rows="5" placeholder="My birthday wish is..." required></textarea>
+          <button class="glow-button" type="submit">SEND YOUR WISH</button>
+        </form>
+        <p class="wish-confirmation" id="wishConfirmation" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="world-section surprise-section" id="surprises" aria-labelledby="surprisesTitle" hidden>
+      <div class="section-heading reveal">
+        <p class="section-kicker">Look a little closer</p>
+        <h2 id="surprisesTitle">Little Surprises</h2>
+      </div>
+      <div class="surprise-grid reveal">
+        <button class="surprise-object surprise-star" data-surprise="You have a smile that can change the shape of an entire day.">✦</button>
+        <button class="surprise-object surprise-moon" data-surprise="You are doing better than you think. Keep going.">☾</button>
+        <button class="surprise-object surprise-gift" data-surprise="A little reminder: you deserve every good thing coming your way.">🎁</button>
+        <button class="surprise-object surprise-flower" data-surprise="Some people make the world feel softer. You are one of them.">❀</button>
+      </div>
+      <p class="surprise-result" id="surpriseResult">There are little treasures hidden here. Tap to find them.</p>
+    </section>
+
+    <section class="world-section final-section" id="final" aria-labelledby="finalTitle" hidden>
+      <canvas class="fireworks-canvas" id="fireworksCanvas" aria-hidden="true"></canvas>
+      <div class="final-content reveal">
+        <p class="section-kicker">Forever cheers to you</p>
+        <h2 id="finalTitle">HAPPY BIRTHDAY,<br><span>MARYAM!</span></h2>
+        <p>May this next chapter be full of friendship, joy, brave dreams, quiet victories, and moments that make you smile long after they pass.</p>
+        <button class="glow-button" id="experienceAgain">EXPERIENCE IT AGAIN</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
