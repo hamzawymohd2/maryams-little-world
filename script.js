@@ -6,6 +6,19 @@
   const backToMenu = document.getElementById("backToMenu");
   const sections = [...document.querySelectorAll(".world-section")];
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const countdownTarget = new Date("2027-05-28T00:00:00");
+  const birthdayLockedCards = [...document.querySelectorAll(".menu-card[data-birthday-lock]")];
+  let birthdayReached = false;
+
+  function updateBirthdayLocks() {
+    birthdayReached = Date.now() >= countdownTarget.getTime();
+    birthdayLockedCards.forEach((card) => {
+      card.disabled = !birthdayReached;
+      card.setAttribute("aria-disabled", String(!birthdayReached));
+      card.querySelector(".menu-lock").hidden = birthdayReached;
+    });
+  }
+  updateBirthdayLocks();
 
   function openSection(id) {
     const target = document.getElementById(id);
@@ -28,7 +41,6 @@
       heading.focus({ preventScroll: true });
     }
     if (target.id === "final") startFireworks();
-    if (target.id === "countdown" && birthdayReached) launchCelebration();
   }
 
   document.querySelectorAll("[data-target]").forEach((button) => {
@@ -48,27 +60,26 @@
     window.setTimeout(() => cinematicTransition.classList.remove("active"), 1400);
   });
 
-  const countdownTarget = new Date("2027-05-28T00:00:00");
   const countdownElements = {
     days: document.getElementById("days"),
     hours: document.getElementById("hours"),
     minutes: document.getElementById("minutes"),
     seconds: document.getElementById("seconds")
   };
-  let birthdayReached = false;
-
   function updateCountdown() {
     const remaining = Math.max(0, countdownTarget.getTime() - Date.now());
-    if (remaining === 0 && !birthdayReached) {
-      birthdayReached = true;
-      document.getElementById("countdownGrid").innerHTML =
-        '<p class="countdown-special">IT\'S MARYAM\'S SPECIAL DAY!</p>';
-      window.setTimeout(launchCelebration, 0);
-      if (!document.getElementById("countdown").hidden) {
-        burstFromElement(document.getElementById("countdownGrid"), 34);
+    if (remaining === 0) {
+      if (!birthdayReached) {
+        updateBirthdayLocks();
+        window.setTimeout(launchCelebration, 0);
       }
+      if (!document.querySelector(".countdown-special")) {
+        document.getElementById("countdownGrid").innerHTML =
+          '<p class="countdown-special">IT\'S MARYAM\'S SPECIAL DAY!</p>';
+      }
+      birthdayReached = true;
+      return;
     }
-    if (birthdayReached) return;
 
     const totalSeconds = Math.floor(remaining / 1000);
     countdownElements.days.textContent = String(Math.floor(totalSeconds / 86400)).padStart(3, "0");

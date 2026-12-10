@@ -53,30 +53,43 @@
           <p>Welcome, Maryam. This is a place for smiles, beautiful memories, heartfelt wishes, and everything that makes you wonderfully you.</p>
         </div>
         <div class="menu-grid" aria-label="Explore your birthday world">
-          <button class="menu-card" data-target="memories">
-            <span class="menu-icon" aria-hidden="true">✧</span><span class="menu-title">OUR LITTLE MEMORIES</span><span class="menu-subtitle">A few moments to keep close</span>
+          <button class="menu-card" data-target="memories" data-birthday-lock disabled aria-disabled="true">
+            <span class="menu-icon" aria-hidden="true">✧</span><span class="menu-title">MARYAM'S MEMORIES</span><span class="menu-subtitle">A few moments to keep close</span><span class="menu-lock" aria-hidden="true">LOCKED UNTIL MAY 28</span>
           </button>
-          <button class="menu-card" data-target="message">
-            <span class="menu-icon" aria-hidden="true">♡</span><span class="menu-title">A LETTER FOR YOU</span><span class="menu-subtitle">A little note from the heart</span>
+          <button class="menu-card" data-target="message" data-birthday-lock disabled aria-disabled="true">
+            <span class="menu-icon" aria-hidden="true">♡</span><span class="menu-title">A LETTER FOR YOU</span><span class="menu-subtitle">A little note from the heart</span><span class="menu-lock" aria-hidden="true">LOCKED UNTIL MAY 28</span>
           </button>
-          <button class="menu-card" data-target="personality">
-            <span class="menu-icon" aria-hidden="true">✦</span><span class="menu-title">LITTLE THINGS ABOUT YOU</span><span class="menu-subtitle">Four reasons you shine</span>
+          <button class="menu-card" data-target="personality" data-birthday-lock disabled aria-disabled="true">
+            <span class="menu-icon" aria-hidden="true">✦</span><span class="menu-title">LITTLE THINGS ABOUT YOU</span><span class="menu-subtitle">Four reasons you shine</span><span class="menu-lock" aria-hidden="true">LOCKED UNTIL MAY 28</span>
           </button>
-          <button class="menu-card" data-target="celebration">
-            <span class="menu-icon" aria-hidden="true">♧</span><span class="menu-title">LET'S MAKE YOUR BIRTHDAY</span><span class="menu-subtitle">Candles, wishes & a little magic</span>
+          <button class="menu-card" data-target="celebration" data-birthday-lock disabled aria-disabled="true">
+            <span class="menu-icon" aria-hidden="true">♧</span><span class="menu-title">LET'S MAKE YOUR BIRTHDAY</span><span class="menu-subtitle">Candles, wishes & a little magic</span><span class="menu-lock" aria-hidden="true">LOCKED UNTIL MAY 28</span>
           </button>
-          <button class="menu-card" data-target="wish">
-            <span class="menu-icon" aria-hidden="true">☾</span><span class="menu-title">MAKE A WISH</span><span class="menu-subtitle">Send a wish into the universe</span>
+          <button class="menu-card" data-target="wish" data-birthday-lock disabled aria-disabled="true">
+            <span class="menu-icon" aria-hidden="true">☾</span><span class="menu-title">MAKE A WISH</span><span class="menu-subtitle">Send a wish into the universe</span><span class="menu-lock" aria-hidden="true">LOCKED UNTIL MAY 28</span>
           </button>
-          <button class="menu-card" data-target="surprises">
-            <span class="menu-icon" aria-hidden="true">◇</span><span class="menu-title">SURPRISE FOR YOU</span><span class="menu-subtitle">Little treasures are hidden here</span>
+          <button class="menu-card" data-target="surprises" data-birthday-lock disabled aria-disabled="true">
+            <span class="menu-icon" aria-hidden="true">◇</span><span class="menu-title">SURPRISE FOR YOU</span><span class="menu-subtitle">Little treasures are hidden here</span><span class="menu-lock" aria-hidden="true">LOCKED UNTIL MAY 28</span>
           </button>
-          <button class="menu-card" data-target="countdown">
-            <span class="menu-icon" aria-hidden="true">⌛</span><span class="menu-title">THE BIG DAY</span><span class="menu-subtitle">See how close your day is</span>
+          <button class="menu-card" data-target="final" data-birthday-lock disabled aria-disabled="true">
+            <span class="menu-icon" aria-hidden="true">☆</span><span class="menu-title">ONE LAST SURPRISE</span><span class="menu-subtitle">A birthday wish, just for you</span><span class="menu-lock" aria-hidden="true">LOCKED UNTIL MAY 28</span>
           </button>
-          <button class="menu-card menu-card-featured" data-target="final">
-            <span class="menu-icon" aria-hidden="true">☆</span><span class="menu-title">ONE LAST SURPRISE</span><span class="menu-subtitle">A birthday wish, just for you</span>
+          <button class="menu-card menu-card-featured menu-card-gift" data-target="gift">
+            <span class="menu-icon" aria-hidden="true">♡</span><span class="menu-title">A LITTLE GIFT MONEY WON'T BUY</span><span class="menu-subtitle">A message from Hamzawy</span>
           </button>
+        </div>
+        <div class="home-countdown" aria-labelledby="countdownTitle">
+          <div class="home-countdown-copy">
+            <p class="section-kicker">The days are getting closer</p>
+            <h3 id="countdownTitle">Until your birthday</h3>
+          </div>
+          <div class="countdown-grid" id="countdownGrid" aria-label="Time until May 28, 2027">
+            <div class="countdown-card"><strong id="days">000</strong><span>DAYS</span></div>
+            <div class="countdown-card"><strong id="hours">00</strong><span>HOURS</span></div>
+            <div class="countdown-card"><strong id="minutes">00</strong><span>MINUTES</span></div>
+            <div class="countdown-card"><strong id="seconds">00</strong><span>SECONDS</span></div>
+          </div>
+          <p class="countdown-date">MAY 28, 2027</p>
         </div>
       </div>
     </section>
@@ -84,37 +97,36 @@
     <section class="world-section memories-section" id="memories" aria-labelledby="memoriesTitle" hidden>
       <div class="section-heading">
         <p class="section-kicker">A little gallery, made with love</p>
-        <h2 id="memoriesTitle">OUR LITTLE MEMORIES</h2>
-        <p class="section-description">A few lovely reminders of the smiles, stories, and beautiful chapters still to come.</p>
+        <h2 id="memoriesTitle">MARYAM'S MEMORIES</h2>
+        <p class="section-description">Three little moments, each holding a little more of your lovely light.</p>
       </div>
       <div class="memory-grid">
         <figure class="memory-card">
-          <img src="assets/placeholder-memory-one.svg" alt="Soft pastel landscape with a glowing moon">
-          <figcaption>A day made brighter by you</figcaption>
+          <img src="assets/maryam-memory-one.jpg" alt="Maryam in a happy moment">
+          <figcaption>Your playful glow is lovely; your kind, happy spirit shines through.</figcaption>
         </figure>
         <figure class="memory-card">
-          <img src="assets/placeholder-memory-two.svg" alt="Pastel landscape with the words A smile worth remembering">
-          <figcaption>A smile worth remembering</figcaption>
+          <img src="assets/maryam-memory-two.png" alt="Maryam taking a playful mirror selfie">
+          <figcaption>That playful pout is adorable, and your kind, cheerful energy shines through.</figcaption>
         </figure>
         <figure class="memory-card">
-          <img src="assets/placeholder-memory-three.svg" alt="Pastel landscape with the words Another beautiful chapter">
-          <figcaption>Another beautiful chapter</figcaption>
+          <img src="assets/maryam-memory-three.jpg" alt="Maryam smiling in a favorite memory">
+          <figcaption>Your happy smile lights up the photo; your kindness makes it unforgettable.</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="world-section countdown-section" id="countdown" aria-labelledby="countdownTitle" hidden>
-      <div class="section-heading reveal">
-        <p class="section-kicker">A beautiful day is approaching</p>
-        <h2 id="countdownTitle">THE BIG DAY IS GETTING CLOSER!</h2>
+    <section class="world-section gift-section" id="gift" aria-labelledby="giftTitle" hidden>
+      <div class="gift-shell">
+        <span class="gift-mark" aria-hidden="true">♡</span>
+        <p class="section-kicker">A little something from the heart</p>
+        <h2 id="giftTitle">A LITTLE GIFT MONEY WON'T BUY<br><em>FROM HAMZAWY</em></h2>
+        <div class="gift-message">
+          <p>Maryam, the best gifts can't be bought. Your kindness and the happiness you bring to ordinary moments are worth more than anything money could buy.</p>
+          <p>I hope this little world makes you smile and reminds you how loved you are. Keep dreaming, keep laughing, and keep being you—the world is brighter with you in it.</p>
+        </div>
+        <p class="gift-signoff">Happy Birthday, Maryam.<br><em>With care, Hamzawy</em></p>
       </div>
-      <div class="countdown-grid reveal" id="countdownGrid">
-        <div class="countdown-card"><strong id="days">000</strong><span>DAYS</span></div>
-        <div class="countdown-card"><strong id="hours">00</strong><span>HOURS</span></div>
-        <div class="countdown-card"><strong id="minutes">00</strong><span>MINUTES</span></div>
-        <div class="countdown-card"><strong id="seconds">00</strong><span>SECONDS</span></div>
-      </div>
-      <p class="countdown-date reveal">May 28, 2027 · 12:00 AM</p>
     </section>
 
     <section class="world-section message-section" id="message" aria-labelledby="messageTitle" hidden>
