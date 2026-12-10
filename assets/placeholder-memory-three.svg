@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ddb1c1"/><stop offset="1" stop-color="#bbc3d6"/></linearGradient></defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <circle cx="140" cy="110" r="62" fill="#fffaf2" opacity=".68"/>
+  <path d="M0 350 Q180 270 360 350 T600 320V420H0Z" fill="#b78b9f" opacity=".42"/>
+  <text x="300" y="220" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="24">Another beautiful chapter</text>
+</svg>
